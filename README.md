@@ -149,3 +149,4 @@ Todas las rutas (excepto `salud`, `login`, el webhook y las del portal público)
 - **Frontend sin React:** el PPT menciona React.js como opción; el piloto usa JavaScript ES6+ modular.
 - Los envíos (saludos de cumpleaños) y el estado de las APIs de caja están **simulados**. El webhook real recibe datos del portal y del simulador de *Canales*.
 - Las pruebas automáticas cubren reglas de negocio, API y base de datos; la interfaz se verificó manualmente en el navegador (los casos manuales pendientes están marcados «Por ejecutar» en el Plan de pruebas).
+Giancarlos Jesus Correa Palomino
