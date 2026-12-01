@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal del Cliente | Atlantic City</title>
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="css/styles.css" rel="stylesheet" />
+</head>
+<body class="portal-body">
+
+<header class="portal-hero text-white text-center px-3">
+  <h1 class="portal-brand h2 mb-1"><i class="bi bi-gem me-2"></i>ATLANTIC CITY</h1>
+  <p class="mb-0 opacity-75">Portal del Cliente · Regístrate en línea y consulta el estado de tus reclamos</p>
+</header>
+
+<main class="container my-4 my-lg-5" style="max-width: 1100px">
+  <div class="row g-4">
+
+    <!-- ============================================================ Registro en línea -->
+    <div class="col-lg-7">
+      <section class="card shadow-sm" aria-labelledby="tituloRegistro">
+        <div class="card-header card-header-ac"><i class="bi bi-person-plus"></i><span id="tituloRegistro">Regístrate en línea</span></div>
+        <div class="card-body">
+          <p class="small text-muted">Con tu registro previo, en recepción te atenderemos más rápido y sin volver a digitar tus datos.</p>
+          <form id="formPortal" novalidate>
+            <div class="row g-2">
+              <div class="col-5 col-sm-4">
+                <label class="form-label small fw-bold" for="pTipo">Tipo de documento</label>
+                <select id="pTipo" class="form-select"><option>DNI</option><option>CE</option><option>Pasaporte</option><option>RUC</option></select>
+              </div>
+              <div class="col-7 col-sm-8">
+                <label class="form-label small fw-bold" for="pNumero">N.° de documento *</label>
+                <input type="text" id="pNumero" class="form-control" maxlength="12" inputmode="numeric" required />
+                <div class="invalid-feedback" data-error="numero_documento"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pNombres">Nombres *</label>
+                <input type="text" id="pNombres" class="form-control" maxlength="80" autocomplete="given-name" required />
+                <div class="invalid-feedback" data-error="nombres"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pApellidos">Apellidos *</label>
+                <input type="text" id="pApellidos" class="form-control" maxlength="80" autocomplete="family-name" required />
+                <div class="invalid-feedback" data-error="apellidos"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pFecha">Fecha de nacimiento *</label>
+                <input type="date" id="pFecha" class="form-control" min="1900-01-01" autocomplete="bday" required />
+                <div class="invalid-feedback" data-error="fecha_nacimiento"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pTel">Teléfono</label>
+                <input type="tel" id="pTel" class="form-control" maxlength="15" autocomplete="tel" />
+                <div class="invalid-feedback" data-error="telefono"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-bold" for="pCorreo">Correo electrónico</label>
+                <input type="email" id="pCorreo" class="form-control" maxlength="100" autocomplete="email" />
+                <div class="invalid-feedback" data-error="correo"></div>
+              </div>
+              <div class="col-12">
+                <label class="form-label small fw-bold" for="pDireccion">Dirección</label>
+                <input type="text" id="pDireccion" class="form-control" maxlength="150" autocomplete="street-address" />
+                <div class="invalid-feedback" data-error="direccion"></div>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pPrefJuego">¿Qué juego prefieres?</label>
+                <select id="pPrefJuego" class="form-select"><option value="">Sin especificar</option></select>
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label small fw-bold" for="pPrefGastro">¿Qué prefieres comer?</label>
+                <select id="pPrefGastro" class="form-select"><option value="">Sin especificar</option></select>
+              </div>
+
+              <!-- Campo trampa contra bots: las personas no lo ven ni lo completan -->
+              <div class="hp" aria-hidden="true"><label>No completar <input type="text" id="pSitioWeb" name="sitio_web" tabindex="-1" autocomplete="off" /></label></div>
+
+              <div class="col-12 mt-2">
+                <div class="form-check bg-light p-2 rounded border" id="pOptInBox">
+                  <input class="form-check-input ms-1" type="checkbox" id="pOptIn" />
+                  <label class="form-check-label small ms-1" for="pOptIn">
+                    Autorizo el tratamiento de mis datos personales por Atlantic City, conforme a la <strong>Ley N.° 29733</strong>, para gestionar mi registro, recibir comunicaciones y beneficios. Puedo ejercer mis derechos de acceso, rectificación y cancelación en recepción. *
+                  </label>
+                  <div class="text-danger small ms-1 d-none" id="pOptInError"></div>
+                </div>
+              </div>
+            </div>
+            <div id="pResultado" class="mt-3" aria-live="polite"></div>
+            <button type="submit" class="btn btn-success w-100 fw-bold mt-3" id="pEnviar"><i class="bi bi-send-check me-1"></i>Registrarme</button>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============================================================ Consulta de reclamo -->
+    <div class="col-lg-5">
+      <section class="card shadow-sm" aria-labelledby="tituloConsulta">
+        <div class="card-header card-header-ac"><i class="bi bi-search"></i><span id="tituloConsulta">Consulta tu reclamo</span></div>
+        <div class="card-body">
+          <p class="small text-muted">Ingresa el código que te entregó nuestro asesor (por ejemplo <strong>INC-0501</strong>) y el documento con el que te atendimos.</p>
+          <form id="formConsulta" novalidate>
+            <div class="mb-2">
+              <label class="form-label small fw-bold" for="cCodigo">Código del reclamo *</label>
+              <input type="text" id="cCodigo" class="form-control text-uppercase" maxlength="12" placeholder="INC-0000" autocomplete="off" />
+            </div>
+            <div class="row g-2">
+              <div class="col-5">
+                <label class="form-label small fw-bold" for="cTipo">Tipo</label>
+                <select id="cTipo" class="form-select"><option>DNI</option><option>CE</option><option>Pasaporte</option><option>RUC</option></select>
+              </div>
+              <div class="col-7">
+                <label class="form-label small fw-bold" for="cNumero">N.° de documento *</label>
+                <input type="text" id="cNumero" class="form-control" maxlength="12" autocomplete="off" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 fw-bold mt-3"><i class="bi bi-search me-1"></i>Consultar estado</button>
+          </form>
+          <div id="cResultado" class="mt-3" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="card shadow-sm mt-4">
+        <div class="card-body small">
+          <div class="fw-bold mb-1"><i class="bi bi-shield-lock-fill text-warning me-1"></i>Tus datos están protegidos</div>
+          <ul class="mb-0 ps-3 text-muted">
+            <li>Solo pedimos lo necesario y con tu autorización.</li>
+            <li>No mostramos tus datos personales en esta página.</li>
+            <li>Cada consulta queda registrada en nuestra bitácora de auditoría.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="text-center small text-muted pb-4">
+  Núcleo CRM · Atlantic City ·<a href="index.html">Acceso del personal</a>
+</footer>
+
+<div class="toast-zona" id="toastZona" aria-live="polite" aria-atomic="false"></div>
+
+<script src="vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+<script src="js/utils.js" defer></script>
+<script src="js/portal.js" defer></script>
+</body>
+</html>

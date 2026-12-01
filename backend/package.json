@@ -1,0 +1,27 @@
+{
+  "name": "nucleo-crm-atlantic-city",
+  "version": "4.0.0",
+  "description": "Backend API RESTful para Núcleo CRM - Caso Atlantic City (Grupo 4) con base de datos SQLite",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "start:https": "node --disable-warning=ExperimentalWarning server.js --https",
+    "cert": "node scripts/crear-certificado.js",
+    "diagramas": "node --disable-warning=ExperimentalWarning scripts/generar-diagramas.js",
+    "reset": "node --disable-warning=ExperimentalWarning scripts/reset.js",
+    "informe": "node scripts/informe-pruebas.js",
+    "test": "node --disable-warning=ExperimentalWarning test/unitarias.test.js && node --disable-warning=ExperimentalWarning test/api.test.js && node --disable-warning=ExperimentalWarning test/basedatos.test.js"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.2",
+    "bootstrap-icons": "^1.11.1",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "selfsigned": "^5.5.0"
+  }
+}

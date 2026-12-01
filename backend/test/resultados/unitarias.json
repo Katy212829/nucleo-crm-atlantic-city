@@ -1,0 +1,354 @@
+{
+ "suite": "unitarias",
+ "ejecutado": "2026-12-01T04:02:49.238Z",
+ "node": "v24.21.0",
+ "total": 86,
+ "aprobadas": 86,
+ "fallas": 0,
+ "pruebas": [
+  {
+   "nombre": "DNI de 8 dígitos es válido",
+   "ok": true
+  },
+  {
+   "nombre": "DNI de 7 dígitos es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "DNI con letras es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "DNI vacío es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "CE de 9 caracteres es válido",
+   "ok": true
+  },
+  {
+   "nombre": "CE de 8 caracteres es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "Pasaporte alfanumérico de 8 es válido",
+   "ok": true
+  },
+  {
+   "nombre": "Pasaporte de 4 caracteres es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "RUC con prefijo 20 es válido",
+   "ok": true
+  },
+  {
+   "nombre": "RUC con prefijo 10 es válido",
+   "ok": true
+  },
+  {
+   "nombre": "RUC con prefijo 12 es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "RUC de 10 dígitos es inválido",
+   "ok": true
+  },
+  {
+   "nombre": "tipo de documento desconocido",
+   "ok": true
+  },
+  {
+   "nombre": "cliente válido no produce errores",
+   "ok": true
+  },
+  {
+   "nombre": "sin opt-in produce error (Ley N.° 29733)",
+   "ok": true
+  },
+  {
+   "nombre": "opt-in \"true\" (texto) se acepta",
+   "ok": true
+  },
+  {
+   "nombre": "nombre con HTML es rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "nombre de un solo carácter es rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "nombre con apóstrofo y guion es válido",
+   "ok": true
+  },
+  {
+   "nombre": "fecha de nacimiento futura es rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "fecha inexistente (30 de febrero) es rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "correo sin arroba es rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "el correo es opcional",
+   "ok": true
+  },
+  {
+   "nombre": "teléfono inválido es rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "dirección con HTML es rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "preferencia fuera del catálogo es rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "preferencias del catálogo se aceptan",
+   "ok": true
+  },
+  {
+   "nombre": "cuerpo nulo no rompe la validación",
+   "ok": true
+  },
+  {
+   "nombre": "se normalizan los espacios del nombre",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: 0 visitas es Nuevo",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: 1 visita es Nuevo",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: 2 visitas es Frecuente (límite inferior)",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: 6 visitas sigue siendo Frecuente",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: más de 6 visitas es VIP",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: gasto mayor a S/ 2,000 es VIP",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: gasto de exactamente S/ 2,000 no alcanza VIP",
+   "ok": true
+  },
+  {
+   "nombre": "segmento: respeta reglas configuradas",
+   "ok": true
+  },
+  {
+   "nombre": "promoción: antes del inicio es Programada",
+   "ok": true
+  },
+  {
+   "nombre": "promoción: el día de inicio ya es Vigente",
+   "ok": true
+  },
+  {
+   "nombre": "promoción: el día de fin sigue Vigente",
+   "ok": true
+  },
+  {
+   "nombre": "promoción: al día siguiente del fin es Vencida",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: 3 h sin atención es verde",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: 11,9 h sigue verde",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: 12,1 h es ámbar (en riesgo)",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: 23,9 h sigue ámbar",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: más de 24 h es rojo y prioridad crítica",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: la prioridad crítica prevalece sobre la urgencia baja",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: dentro de plazo conserva la urgencia original",
+   "ok": true
+  },
+  {
+   "nombre": "SLA: un ticket resuelto mide su tiempo de resolución y no se pone rojo",
+   "ok": true
+  },
+  {
+   "nombre": "el código del ticket se forma con 4 dígitos",
+   "ok": true
+  },
+  {
+   "nombre": "el ticket siempre devuelve un historial (aunque esté vacío)",
+   "ok": true
+  },
+  {
+   "nombre": "sumarDias cruza de mes",
+   "ok": true
+  },
+  {
+   "nombre": "sumarDias cruza de año",
+   "ok": true
+  },
+  {
+   "nombre": "sumarDias respeta el año bisiesto",
+   "ok": true
+  },
+  {
+   "nombre": "diasEntre cuenta la diferencia",
+   "ok": true
+  },
+  {
+   "nombre": "fechaValida acepta solo fechas reales AAAA-MM-DD",
+   "ok": true
+  },
+  {
+   "nombre": "normalizar quita tildes, mayúsculas y espacios",
+   "ok": true
+  },
+  {
+   "nombre": "normalizar tolera valores nulos",
+   "ok": true
+  },
+  {
+   "nombre": "cifrar produce el formato enc1: sin dejar el texto en claro",
+   "ok": true
+  },
+  {
+   "nombre": "descifrar devuelve el valor original",
+   "ok": true
+  },
+  {
+   "nombre": "cada cifrado usa un vector aleatorio distinto (el mismo texto no da el mismo resultado)",
+   "ok": true
+  },
+  {
+   "nombre": "vacío, null y undefined se guardan como NULL",
+   "ok": true
+  },
+  {
+   "nombre": "descifrar NULL devuelve cadena vacía",
+   "ok": true
+  },
+  {
+   "nombre": "el cifrado conserva tildes y símbolos",
+   "ok": true
+  },
+  {
+   "nombre": "un valor alterado no se puede descifrar (autenticación GCM)",
+   "ok": true
+  },
+  {
+   "nombre": "una columna protegida con texto plano es rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "esCifrado distingue valores cifrados",
+   "ok": true
+  },
+  {
+   "nombre": "la contraseña se guarda con scrypt + sal, no en texto plano",
+   "ok": true
+  },
+  {
+   "nombre": "la misma contraseña genera hashes distintos (sal aleatoria)",
+   "ok": true
+  },
+  {
+   "nombre": "login correcto devuelve un JWT",
+   "ok": true
+  },
+  {
+   "nombre": "el correo no distingue mayúsculas",
+   "ok": true
+  },
+  {
+   "nombre": "clave incorrecta devuelve 401",
+   "ok": true
+  },
+  {
+   "nombre": "correo inexistente devuelve el mismo 401 (no revela si existe)",
+   "ok": true
+  },
+  {
+   "nombre": "el token contiene rol, usuario y vencimiento",
+   "ok": true
+  },
+  {
+   "nombre": "un token con la firma alterada es rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "tokens mal formados son rechazados",
+   "ok": true
+  },
+  {
+   "nombre": "cambiar el rol dentro del token invalida la firma",
+   "ok": true
+  },
+  {
+   "nombre": "tras 10 intentos fallidos se bloquea el inicio de sesión (429)",
+   "ok": true
+  },
+  {
+   "nombre": "durante el bloqueo ni la clave correcta entra",
+   "ok": true
+  },
+  {
+   "nombre": "RBAC: Caja registra clientes pero no ve KPIs",
+   "ok": true
+  },
+  {
+   "nombre": "RBAC: el ranking es solo de Gerencia",
+   "ok": true
+  },
+  {
+   "nombre": "RBAC: saldo y gasto solo para Marketing y Gerencia",
+   "ok": true
+  },
+  {
+   "nombre": "RBAC: sin usuario o con permiso desconocido se deniega",
+   "ok": true
+  },
+  {
+   "nombre": "RBAC: permisos por rol",
+   "ok": true
+  },
+  {
+   "nombre": "el middleware permitir() responde 403 a un rol sin permiso",
+   "ok": true
+  },
+  {
+   "nombre": "el middleware permitir() deja pasar a un rol con permiso",
+   "ok": true
+  }
+ ]
+}

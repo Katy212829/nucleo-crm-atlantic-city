@@ -1,0 +1,7 @@
+# Dependencias
+node_modules/
+
+# Datos y secretos locales del piloto (no se comparten)
+backend/data/
+backend/certs/
+*.corrupto

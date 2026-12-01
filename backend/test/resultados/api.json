@@ -1,0 +1,606 @@
+{
+ "suite": "api",
+ "ejecutado": "2026-12-01T04:02:54.764Z",
+ "node": "v24.21.0",
+ "total": 149,
+ "aprobadas": 149,
+ "fallas": 0,
+ "pruebas": [
+  {
+   "nombre": "login de los 4 roles",
+   "ok": true
+  },
+  {
+   "nombre": "sin token -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "token falso -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "token con firma alterada -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "clave incorrecta -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "login vacío -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "JSON malformado -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no ve KPIs",
+   "ok": true
+  },
+  {
+   "nombre": "SAC no ve KPIs",
+   "ok": true
+  },
+  {
+   "nombre": "MKT ve KPIs",
+   "ok": true
+  },
+  {
+   "nombre": "MKT no ve ranking (solo Gerencia)",
+   "ok": true
+  },
+  {
+   "nombre": "GERENCIA ve ranking",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no ve segmentación",
+   "ok": true
+  },
+  {
+   "nombre": "MKT no ve bitácora",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no crea campañas",
+   "ok": true
+  },
+  {
+   "nombre": "MKT no valida en caja",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no resuelve tickets",
+   "ok": true
+  },
+  {
+   "nombre": "SAC no registra clientes",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no ve integraciones",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no recibe saldo ni gasto",
+   "ok": true
+  },
+  {
+   "nombre": "MKT recibe saldo y gasto",
+   "ok": true
+  },
+  {
+   "nombre": "SAC: listado sin saldo",
+   "ok": true
+  },
+  {
+   "nombre": "ficha 360 de CAJA sin montos",
+   "ok": true
+  },
+  {
+   "nombre": "listado de clientes",
+   "ok": true
+  },
+  {
+   "nombre": "búsqueda con formato inválido -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "DNI inexistente -> no encontrado",
+   "ok": true
+  },
+  {
+   "nombre": "búsqueda sin número -> 400 (ya no filtra el padrón)",
+   "ok": true
+  },
+  {
+   "nombre": "autocompletado por documento",
+   "ok": true
+  },
+  {
+   "nombre": "autocompletado por apellido",
+   "ok": true
+  },
+  {
+   "nombre": "autocompletado exige 3 caracteres",
+   "ok": true
+  },
+  {
+   "nombre": "DNI duplicado -> 409",
+   "ok": true
+  },
+  {
+   "nombre": "sin opt-in -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "DNI \"abc\" rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "DNI de 7 dígitos rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "cuerpo incompleto -> 400 (antes era 500)",
+   "ok": true
+  },
+  {
+   "nombre": "nombre con HTML rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "fecha de nacimiento futura rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "correo inválido rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "homónimo -> 422",
+   "ok": true
+  },
+  {
+   "nombre": "homónimo detectado ignorando mayúsculas/espacios",
+   "ok": true
+  },
+  {
+   "nombre": "alta válida; el origen lo fija el servidor",
+   "ok": true
+  },
+  {
+   "nombre": "id correlativo",
+   "ok": true
+  },
+  {
+   "nombre": "reintento del mismo documento -> 409",
+   "ok": true
+  },
+  {
+   "nombre": "homónimo confirmado se registra",
+   "ok": true
+  },
+  {
+   "nombre": "KPI de duplicados refleja el homónimo confirmado",
+   "ok": true
+  },
+  {
+   "nombre": "catálogos incluyen RUC y preferencias",
+   "ok": true
+  },
+  {
+   "nombre": "RUC con prefijo inválido rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "RUC de 10 dígitos rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "preferencia fuera del catálogo rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "dirección con HTML rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "dirección y preferencias son opcionales",
+   "ok": true
+  },
+  {
+   "nombre": "alta con RUC, dirección y preferencias",
+   "ok": true
+  },
+  {
+   "nombre": "la ficha 360° devuelve dirección y preferencias",
+   "ok": true
+  },
+  {
+   "nombre": "búsqueda por RUC",
+   "ok": true
+  },
+  {
+   "nombre": "cliente de ejemplo con preferencias",
+   "ok": true
+  },
+  {
+   "nombre": "segmentación filtrada por preferencia de juego",
+   "ok": true
+  },
+  {
+   "nombre": "filtro por preferencia sin coincidencias",
+   "ok": true
+  },
+  {
+   "nombre": "catálogos públicos (sin datos internos)",
+   "ok": true
+  },
+  {
+   "nombre": "portal: registro aceptado (202)",
+   "ok": true
+  },
+  {
+   "nombre": "portal: la ficha se crea con Origen: Web y sus preferencias",
+   "ok": true
+  },
+  {
+   "nombre": "portal: documento repetido recibe la MISMA respuesta (no revela si existe)",
+   "ok": true
+  },
+  {
+   "nombre": "portal: no se duplica la ficha",
+   "ok": true
+  },
+  {
+   "nombre": "portal: exige opt-in",
+   "ok": true
+  },
+  {
+   "nombre": "portal: valida el formato del documento",
+   "ok": true
+  },
+  {
+   "nombre": "portal: el campo trampa recibe respuesta normal",
+   "ok": true
+  },
+  {
+   "nombre": "portal: el bot (campo trampa) no crea ficha",
+   "ok": true
+  },
+  {
+   "nombre": "portal: homónimo no se crea y no filtra datos del cliente existente",
+   "ok": true
+  },
+  {
+   "nombre": "portal: el homónimo queda para revisión manual",
+   "ok": true
+  },
+  {
+   "nombre": "portal: revisión manual registrada en bitácora",
+   "ok": true
+  },
+  {
+   "nombre": "portal: consulta de reclamo devuelve solo lo mínimo",
+   "ok": true
+  },
+  {
+   "nombre": "portal: documento que no es del titular -> 404 genérico",
+   "ok": true
+  },
+  {
+   "nombre": "portal: código inexistente -> 404 genérico",
+   "ok": true
+  },
+  {
+   "nombre": "portal: consulta incompleta -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "portal: con el canal web caído responde 503",
+   "ok": true
+  },
+  {
+   "nombre": "portal: el límite de solicitudes por IP responde 429",
+   "ok": true
+  },
+  {
+   "nombre": "promociones de ejemplo: vigente, vigente y vencida",
+   "ok": true
+  },
+  {
+   "nombre": "vencida rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "sede incorrecta rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "cliente de otro segmento rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "cupón válido aplicado",
+   "ok": true
+  },
+  {
+   "nombre": "promoción inexistente -> 404",
+   "ok": true
+  },
+  {
+   "nombre": "intento rechazado queda en la bitácora",
+   "ok": true
+  },
+  {
+   "nombre": "bitácora usa el usuario real del token",
+   "ok": true
+  },
+  {
+   "nombre": "MKT crea campaña",
+   "ok": true
+  },
+  {
+   "nombre": "campaña con fin < inicio rechazada",
+   "ok": true
+  },
+  {
+   "nombre": "campaña futura queda Programada",
+   "ok": true
+  },
+  {
+   "nombre": "campaña programada rechazada en caja",
+   "ok": true
+  },
+  {
+   "nombre": "INC-0501 en rojo por horas reales",
+   "ok": true
+  },
+  {
+   "nombre": "INC-0503 en ámbar (16 h)",
+   "ok": true
+  },
+  {
+   "nombre": "INC-0504 en verde (3 h)",
+   "ok": true
+  },
+  {
+   "nombre": "la bandeja ordena por criticidad",
+   "ok": true
+  },
+  {
+   "nombre": "resumen SLA",
+   "ok": true
+  },
+  {
+   "nombre": "ticket nuevo: código único, Pendiente, con fecha/hora",
+   "ok": true
+  },
+  {
+   "nombre": "ticket de cliente inexistente -> 404",
+   "ok": true
+  },
+  {
+   "nombre": "ticket con sede inválida -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "Pendiente -> En Proceso",
+   "ok": true
+  },
+  {
+   "nombre": "En Proceso -> Resuelto con historial",
+   "ok": true
+  },
+  {
+   "nombre": "no se reabre un ticket resuelto",
+   "ok": true
+  },
+  {
+   "nombre": "al cambiar de estado el SLA se reinicia",
+   "ok": true
+  },
+  {
+   "nombre": "resumen SLA sin rojos tras atender",
+   "ok": true
+  },
+  {
+   "nombre": "historial cronológico por cliente",
+   "ok": true
+  },
+  {
+   "nombre": "segmentación con resumen",
+   "ok": true
+  },
+  {
+   "nombre": "filtro por segmento",
+   "ok": true
+  },
+  {
+   "nombre": "MKT cambia reglas",
+   "ok": true
+  },
+  {
+   "nombre": "segmento sugerido refleja las reglas nuevas antes del cierre",
+   "ok": true
+  },
+  {
+   "nombre": "cierre diario reclasifica",
+   "ok": true
+  },
+  {
+   "nombre": "reglas incoherentes rechazadas",
+   "ok": true
+  },
+  {
+   "nombre": "webhook sin clave -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "webhook con clave errónea -> 401",
+   "ok": true
+  },
+  {
+   "nombre": "webhook crea cliente con Origen: Web en < 3 s",
+   "ok": true
+  },
+  {
+   "nombre": "webhook sin opt-in rechazado",
+   "ok": true
+  },
+  {
+   "nombre": "el lead web ya es visible en caja",
+   "ok": true
+  },
+  {
+   "nombre": "GERENCIA simula falla de API",
+   "ok": true
+  },
+  {
+   "nombre": "la falla queda en el log de errores",
+   "ok": true
+  },
+  {
+   "nombre": "MKT no puede alterar APIs",
+   "ok": true
+  },
+  {
+   "nombre": "con el canal web caído el webhook responde 503",
+   "ok": true
+  },
+  {
+   "nombre": "saludo de cumpleaños generado para el cliente que cumple hoy",
+   "ok": true
+  },
+  {
+   "nombre": "segunda ejecución NO duplica el saludo",
+   "ok": true
+  },
+  {
+   "nombre": "un solo saludo por cumpleaños",
+   "ok": true
+  },
+  {
+   "nombre": "una sola alerta SLA por ticket",
+   "ok": true
+  },
+  {
+   "nombre": "CAJA no ejecuta automatizaciones",
+   "ok": true
+  },
+  {
+   "nombre": "KPIs globales",
+   "ok": true
+  },
+  {
+   "nombre": "KPIs calculados en < 3 s",
+   "ok": true
+  },
+  {
+   "nombre": "filtro por sede",
+   "ok": true
+  },
+  {
+   "nombre": "filtro por rango de fechas",
+   "ok": true
+  },
+  {
+   "nombre": "rango inválido -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "desde > hasta -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "sede inválida -> 400",
+   "ok": true
+  },
+  {
+   "nombre": "reporte de canje por sede",
+   "ok": true
+  },
+  {
+   "nombre": "reporte de canje por segmento",
+   "ok": true
+  },
+  {
+   "nombre": "top clientes por gasto",
+   "ok": true
+  },
+  {
+   "nombre": "top clientes por visitas",
+   "ok": true
+  },
+  {
+   "nombre": "documentación: el esquema real tiene 18 tablas y sus relaciones",
+   "ok": true
+  },
+  {
+   "nombre": "documentación: indica llaves primarias y foráneas",
+   "ok": true
+  },
+  {
+   "nombre": "documentación: marca las columnas cifradas",
+   "ok": true
+  },
+  {
+   "nombre": "documentación: muestra el tipo de diseño (NUMBER(10,2))",
+   "ok": true
+  },
+  {
+   "nombre": "3NF: promocion no guarda el total emitido (se calcula)",
+   "ok": true
+  },
+  {
+   "nombre": "3NF: el historial referencia al usuario por llave foránea",
+   "ok": true
+  },
+  {
+   "nombre": "documentación: solo Gerencia accede al esquema",
+   "ok": true
+  },
+  {
+   "nombre": "/auth/yo devuelve permisos del rol",
+   "ok": true
+  },
+  {
+   "nombre": "ruta desconocida -> 404 JSON",
+   "ok": true
+  },
+  {
+   "nombre": "cabeceras de seguridad (CSP, X-Frame-Options)",
+   "ok": true
+  },
+  {
+   "nombre": "CSP sin dominios externos (todo se sirve localmente)",
+   "ok": true
+  },
+  {
+   "nombre": "Bootstrap y Bootstrap Icons se sirven localmente",
+   "ok": true
+  },
+  {
+   "nombre": "las páginas no cargan recursos de internet",
+   "ok": true
+  },
+  {
+   "nombre": "el portal de clientes se sirve sin sesión",
+   "ok": true
+  },
+  {
+   "nombre": "HTTPS: el servidor responde por TLS",
+   "ok": true
+  },
+  {
+   "nombre": "HTTPS: protocolo TLS 1.2 o superior",
+   "ok": true
+  },
+  {
+   "nombre": "HTTPS: cabecera HSTS presente",
+   "ok": true
+  }
+ ]
+}

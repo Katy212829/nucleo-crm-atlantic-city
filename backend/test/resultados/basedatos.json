@@ -1,0 +1,178 @@
+{
+ "suite": "basedatos",
+ "ejecutado": "2026-12-01T04:02:56.888Z",
+ "node": "v24.21.0",
+ "total": 42,
+ "aprobadas": 42,
+ "fallas": 0,
+ "pruebas": [
+  {
+   "nombre": "el esquema crea las 18 tablas del script SQL",
+   "ok": true
+  },
+  {
+   "nombre": "las llaves foráneas están activas",
+   "ok": true
+  },
+  {
+   "nombre": "los datos de ejemplo no violan ninguna llave foránea",
+   "ok": true
+  },
+  {
+   "nombre": "integridad de la base de datos",
+   "ok": true
+  },
+  {
+   "nombre": "datos de ejemplo cargados con SQL",
+   "ok": true
+  },
+  {
+   "nombre": "la bitácora de auditoría se guarda en la base",
+   "ok": true
+  },
+  {
+   "nombre": "las tablas coinciden con el script SQL",
+   "ok": true
+  },
+  {
+   "nombre": "las columnas de cada tabla coinciden con el script SQL",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: documento duplicado (UNIQUE)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: opt-in fuera de 0/1 (CHECK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: origen no permitido (CHECK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: tipo de documento inexistente (FK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: estado de incidencia inválido (CHECK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: promoción con fin < inicio (CHECK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: visita de cliente inexistente (FK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: correo de usuario repetido (UNIQUE)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: estado de API inválido (CHECK)",
+   "ok": true
+  },
+  {
+   "nombre": "restricción: tarea automática duplicada (UNIQUE referencia)",
+   "ok": true
+  },
+  {
+   "nombre": "SQL: búsqueda sin distinguir tildes ni mayúsculas",
+   "ok": true
+  },
+  {
+   "nombre": "SQL: la clave UNIQUE evita saludos duplicados",
+   "ok": true
+  },
+  {
+   "nombre": "SQL: KPIs con GROUP BY",
+   "ok": true
+  },
+  {
+   "nombre": "transacción: si falla un paso se deshace todo",
+   "ok": true
+  },
+  {
+   "nombre": "inyección SQL: la búsqueda por documento usa parámetros",
+   "ok": true
+  },
+  {
+   "nombre": "inyección SQL: sugerencias no interpretan comodines ni comillas",
+   "ok": true
+  },
+  {
+   "nombre": "inyección SQL: el nombre malicioso se rechaza y la tabla sigue existiendo",
+   "ok": true
+  },
+  {
+   "nombre": "alta de cliente de prueba",
+   "ok": true
+  },
+  {
+   "nombre": "se crea el archivo crm.db",
+   "ok": true
+  },
+  {
+   "nombre": "AES-256-GCM: correo, teléfono y dirección no aparecen en claro en el archivo",
+   "ok": true
+  },
+  {
+   "nombre": "AES-256-GCM: tampoco los datos de ejemplo",
+   "ok": true
+  },
+  {
+   "nombre": "las celdas protegidas guardan el formato cifrado (enc1:)",
+   "ok": true
+  },
+  {
+   "nombre": "el documento queda en claro a propósito (se busca con SQL)",
+   "ok": true
+  },
+  {
+   "nombre": "tras reiniciar se conservan los clientes",
+   "ok": true
+  },
+  {
+   "nombre": "los datos cifrados se descifran correctamente al leer",
+   "ok": true
+  },
+  {
+   "nombre": "en la base las columnas protegidas están cifradas (correo y saldo)",
+   "ok": true
+  },
+  {
+   "nombre": "las fechas de los tickets se conservan (el SLA sigue corriendo)",
+   "ok": true
+  },
+  {
+   "nombre": "los ids correlativos continúan sin repetirse",
+   "ok": true
+  },
+  {
+   "nombre": "el reinicio queda en la bitácora",
+   "ok": true
+  },
+  {
+   "nombre": "los usuarios y su rol viven en la base (login consulta la tabla usuario)",
+   "ok": true
+  },
+  {
+   "nombre": "una celda cifrada alterada no se puede leer (GCM la autentica)",
+   "ok": true
+  },
+  {
+   "nombre": "clave incorrecta: el servidor se niega a arrancar con un mensaje claro",
+   "ok": true
+  },
+  {
+   "nombre": "reset: el archivo de la base se elimina",
+   "ok": true
+  },
+  {
+   "nombre": "reset: la base se recrea con los datos de ejemplo",
+   "ok": true
+  }
+ ]
+}
